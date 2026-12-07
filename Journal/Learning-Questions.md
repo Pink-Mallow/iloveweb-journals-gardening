@@ -148,3 +148,23 @@ You discuss the sprint planning, talk about what you want to build and divide th
 I laid out the weeks on which topics will be discussed on school and where the main focus will be.
 Then I laid out what I've done and which tasks will yet need to be done. 
 Based on that, I made a list of tasks, weighed them out, broke them down if needed and made sure it is ready to be picked up by me.
+
+### Retrospect
+
+**Closing issues**.  
+I've put up big issues but didn't break them down to save me some time.
+
+
+I'm mad that I wasn't on time about building a post form sooner.
+I'm sad that I couldn't achieve my learning questions.
+I'm glad that I've tried to do as much as I could do despite my chaotic mind.
+
+- **What's standing out? What's unexpected?**
+What's standing out was that I haven't made much new issues and closed issues which was not what my goal was.
+- **What was difficult about this task? What was fun?**
+What was difficult was the estimation of difficulty and time. It was fun but it did frustrate me sometimes as it would take more time than I intended for it to be.
+- **What patterns do you see? What do they mean for you as a team?**
+The patterns I see is that i fall back into my old habits and spent unnecessary amount of time on in which the task could be devided into smaller ones.
+
+Suggestions on how to continue?
+I should take my refinement serious and check my projectboard, issues, and tasks regulary to make sure it is all up to date, isn't lacking anything, and needs to be split into smaller tasks.
