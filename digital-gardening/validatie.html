@@ -1,0 +1,37 @@
+<form action="">
+  <fieldset class="validatie">
+    <legend>Selecteer een optie</legend>
+
+    <label>naam<input name="optie" required/> <span></span></label> 
+    <label>achternaam<input name="optie" required/><span></span></label> 
+    <label>weird comment<input name="optie" required/><span></span></label> 
+    <span>valid</span>
+
+    <button type="submit">Verstuur </button>
+  </fieldset>
+</form>
+
+<style>
+  .validatie {
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+  }
+
+  input:user-invalid{
+    border: 2px solid red;
+  }
+  input:user-invalid + span::before {
+    content: "invalid";
+    color: red;
+  }
+
+  input:user-valid {
+    border: 2px solid green;
+  }
+
+  input:user-valid + span::before {
+  content: "check";
+  color: green;
+}
+</style>
